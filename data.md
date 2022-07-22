@@ -118,135 +118,136 @@ Below are some data formats that are commonly used for open data, with a special
 JavaScript Object Notation (JSON) is an open standard data exchange and file format. It was derived from JavaScript, but many other programming languages can handle it. JSON is often used in REST APIs. As a JavaScript user, be aware that in JSON notation, all object keys must use double quotes, while JavaScript also allows single or no quotes for keys. Also for strings, only double quotes are allowed.
    
 
-    Bathing water quality in Thurgau. Source: [opedata.swiss](https://opendata.swiss/de/dataset/gewasserqualitat-an-offentlichen-badeplatzen-im-kanton-thurgau)
+Bathing water quality in Thurgau. Source: [opedata.swiss](https://opendata.swiss/de/dataset/gewasserqualitat-an-offentlichen-badeplatzen-im-kanton-thurgau)
 
-    ``` json
-    [
-        {
-            "erhebungsdatum": "2019-05-14",
-            "objectid": 1,
-            "psid": 2481,
-            "badeplatz": "\"Arbon Seebad\"",
-            "gewaesser": "\"Bodensee\"",
-            "probennr": 286518,
-            "qualitaetsklasse": "A"
-        },
-        {
-            "erhebungsdatum": "2019-05-14",
-            "objectid": 4,
-            "psid": 6446,
-            "badeplatz": "\"Wiedehorn Badeplatz\"",
-            "gewaesser": "\"Bodensee\"",
-            "probennr": 286519,
-            "qualitaetsklasse": "B"
-        }
-    ]
-    ```
+```json
+[
+    {
+        "erhebungsdatum": "2019-05-14",
+        "objectid": 1,
+        "psid": 2481,
+        "badeplatz": "\"Arbon Seebad\"",
+        "gewaesser": "\"Bodensee\"",
+        "probennr": 286518,
+        "qualitaetsklasse": "A"
+    },
+    {
+        "erhebungsdatum": "2019-05-14",
+        "objectid": 4,
+        "psid": 6446,
+        "badeplatz": "\"Wiedehorn Badeplatz\"",
+        "gewaesser": "\"Bodensee\"",
+        "probennr": 286519,
+        "qualitaetsklasse": "B"
+    }
+]
+```
 
 
 ### XML
 Extensible Markup Language (XML) is a markup language and file format for storing, transmitting, and reconstructing arbitrary data. XML can be used with a schema system. It is a commonly used format for transmitting data through web services. It is also used to store documents, for example for the open document format (ODF) or vector graphics (SVG).
 
-   Water temperatures. Source: [opendata.swiss](https://opendata.swiss/de/dataset/wassertemperaturen-freibader)
+Water temperatures. Source: [opendata.swiss](https://opendata.swiss/de/dataset/wassertemperaturen-freibader)
 
 
-    ``` xml
-    <?xml version="1.0" encoding="UTF-8"?>
-    <bathinfos>
-        <baths>
-            <bath>
-                <title>Flussbad Au-Höngg</title>
-                <temperatureWater>25</temperatureWater>
-                <poiid>flb6938</poiid>
-                <dateModified><![CDATA[Fr, 22.07.2022 12:47]]></dateModified>
-                <openClosedTextPlain><![CDATA[offen Bad ist gut besucht]]></openClosedTextPlain>
-                <urlPage>https://www.stadt-zuerich.ch/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_au_hoengg.html</urlPage>
-                <pathPage>/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_au_hoengg</pathPage>
-                <urlAddressAndOpeningHours>https://www.stadt-zuerich.ch/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_au_hoengg/jcr:content/mainparsys/texttitleimage.html</urlAddressAndOpeningHours>
-            </bath>
-            <bath>
-                <title>Flussbad Oberer Letten</title>
-                <temperatureWater>25</temperatureWater>
-                <poiid>flb6939</poiid>
-                <dateModified><![CDATA[Fr, 22.07.2022 14:21]]></dateModified>
-                <openClosedTextPlain><![CDATA[offen Bad ist sehr gut besucht.]]></openClosedTextPlain>
-                <urlPage>https://www.stadt-zuerich.ch/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_oberer_letten.html</urlPage>
-                <pathPage>/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_oberer_letten</pathPage>
-                <urlAddressAndOpeningHours>https://www.stadt-zuerich.ch/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_oberer_letten/jcr:content/mainparsys/texttitleimage.html</urlAddressAndOpeningHours>
-            </bath>
-        </baths>
-    </bathinfos>   
-    ```
+```xml
+<?xml version="1.0" encoding="UTF-8"?>
+<bathinfos>
+    <baths>
+        <bath>
+            <title>Flussbad Au-Höngg</title>
+            <temperatureWater>25</temperatureWater>
+            <poiid>flb6938</poiid>
+            <dateModified><![CDATA[Fr, 22.07.2022 12:47]]></dateModified>
+            <openClosedTextPlain><![CDATA[offen Bad ist gut besucht]]></openClosedTextPlain>
+            <urlPage>https://www.stadt-zuerich.ch/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_au_hoengg.html</urlPage>
+            <pathPage>/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_au_hoengg</pathPage>
+            <urlAddressAndOpeningHours>https://www.stadt-zuerich.ch/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_au_hoengg/jcr:content/mainparsys/texttitleimage.html</urlAddressAndOpeningHours>
+        </bath>
+        <bath>
+            <title>Flussbad Oberer Letten</title>
+            <temperatureWater>25</temperatureWater>
+            <poiid>flb6939</poiid>
+            <dateModified><![CDATA[Fr, 22.07.2022 14:21]]></dateModified>
+            <openClosedTextPlain><![CDATA[offen Bad ist sehr gut besucht.]]></openClosedTextPlain>
+            <urlPage>https://www.stadt-zuerich.ch/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_oberer_letten.html</urlPage>
+            <pathPage>/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_oberer_letten</pathPage>
+            <urlAddressAndOpeningHours>https://www.stadt-zuerich.ch/content/ssd/de/index/sport/schwimmen/sommerbaeder/flussbad_oberer_letten/jcr:content/mainparsys/texttitleimage.html</urlAddressAndOpeningHours>
+        </bath>
+    </baths>
+</bathinfos>   
+```
 
 ### CSV
 Comma-separated values (CSV) is text-based file format that is not fully standardized. CSV can used to store tabular data. Each line in the CSV files corresponds to one row in the table. Columns are often separated with comma, but sometimes other delimiters, such as semi-colons, are used. Each row needs to have the same number of columns Sometimes, the first row in a CSV files represents the table header. CSVs can be easily loaded into Excel.
 
-    Bathing water quality in Thurgau (same as the json example, this time in csv). Source: [opedata.swiss](https://opendata.swiss/de/dataset/gewasserqualitat-an-offentlichen-badeplatzen-im-kanton-thurgau)
-    ``` cs
-    erhebungsdatum;objectid;psid;badeplatz;gewaesser;probennr;qualitaetsklasse
-    2019-05-14;1;2481;"""Arbon Seebad""";"""Bodensee""";286518;A
-    2019-05-14;4;6446;"""Wiedehorn Badeplatz""";"""Bodensee""";286519;B
-    ```
+Bathing water quality in Thurgau (same as the json example, this time in csv). Source: [opedata.swiss](https://opendata.swiss/de/dataset/gewasserqualitat-an-offentlichen-badeplatzen-im-kanton-thurgau)
 
-    Formated as a table (for example with Excel).
+```cs
+erhebungsdatum;objectid;psid;badeplatz;gewaesser;probennr;qualitaetsklasse
+2019-05-14;1;2481;"""Arbon Seebad""";"""Bodensee""";286518;A
+2019-05-14;4;6446;"""Wiedehorn Badeplatz""";"""Bodensee""";286519;B
+```
 
-    | erhebungsdatum | objectid | psid | badeplatz             | gewaesser  | probennr | qualitaetsklasse |
-    | -------------- | -------- | ---- | --------------------- | ---------- | -------- | ---------------- |
-    | 14.05.2019     | 1        | 2481 | "Arbon Seebad"        | "Bodensee" | 286518   | A                |
-    | 14.05.2019     | 4        | 6446 | "Wiedehorn Badeplatz" | "Bodensee" | 286519   | B                |
- 
+Formated as a table (for example with Excel).
+
+| erhebungsdatum | objectid | psid | badeplatz             | gewaesser  | probennr | qualitaetsklasse |
+| -------------- | -------- | ---- | --------------------- | ---------- | -------- | ---------------- |
+| 14.05.2019     | 1        | 2481 | "Arbon Seebad"        | "Bodensee" | 286518   | A                |
+| 14.05.2019     | 4        | 6446 | "Wiedehorn Badeplatz" | "Bodensee" | 286519   | B                |
+
 
 ### GeoJSON
 GeoJSON is an open [standard](https://geojson.org/) file format for representing map data based on JSON. *"GeoJSON supports the following geometry types: Point, LineString, Polygon, MultiPoint, MultiLineString, and MultiPolygon. Geometric objects with additional properties are Feature objects. Sets of features are contained by FeatureCollection objects."*
 
-    ``` json
-    {
-        "type": "Feature",
-        "geometry": {
-            "type": "Point",
-            "coordinates": [125.6, 10.1]
-        },
-        "properties": {
-            "name": "Dinagat Islands"
-        }
+```json
+{
+    "type": "Feature",
+    "geometry": {
+        "type": "Point",
+        "coordinates": [125.6, 10.1]
+    },
+    "properties": {
+        "name": "Dinagat Islands"
     }
-    ```
+}
+```
 ### GPX
 GPS Exchange Format (GPX) is an XML-based file format for GPS data. It can be used to describe waypoints, tracks, and routes. GPX tracks are often produced in route-planning applications and can be loaded onto GPS devices or smartwatches.
 
 Source: Example track exported from [Switzerland Mobility](https://map.mountainbikeland.ch).
 
-    ``` xml
-    <?xml version="1.0" encoding="utf-8"?>
-    <gpx version="1.1" creator="MySchweizMobil - https://map.schweizmobil.ch/"
-        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xmlns="http://www.topografix.com/GPX/1/1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
-        <metadata>
-            <name>Aelggi</name>
-            <bounds minlat="46.77225931617431" minlon="8.163926132488996" maxlat="46.84572110977024" maxlon="8.241820299997926" />
-        </metadata>
-        <trk>
-            <name>Aelggi</name>
-            <trkseg>
-                <trkpt lat="46.83668910898268" lon="8.186133088544011">
-                    <ele>484.1099853515625</ele>
-                </trkpt>
-                <trkpt lat="46.83833410893567" lon="8.1874900883995">
-                    <ele>484.21998596191406</ele>
-                </trkpt>
-                <trkpt lat="46.83978811069392" lon="8.192561089992523">
-                    <ele>492.3199920654297</ele>
-                </trkpt>
-                <trkpt lat="46.840864109573886" lon="8.194474088959396">
-                    <ele>486.5</ele>
-                </trkpt>
-                <trkpt lat="46.84183610929176" lon="8.197371088899672">
-                    <ele>485.4599914550781</ele>
-                </trkpt>
-            </trkseg>
-        </trk>
-    </gpx>                
-    ```
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<gpx version="1.1" creator="MySchweizMobil - https://map.schweizmobil.ch/"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns="http://www.topografix.com/GPX/1/1" xsi:schemaLocation="http://www.topografix.com/GPX/1/1 http://www.topografix.com/GPX/1/1/gpx.xsd">
+    <metadata>
+        <name>Aelggi</name>
+        <bounds minlat="46.77225931617431" minlon="8.163926132488996" maxlat="46.84572110977024" maxlon="8.241820299997926" />
+    </metadata>
+    <trk>
+        <name>Aelggi</name>
+        <trkseg>
+            <trkpt lat="46.83668910898268" lon="8.186133088544011">
+                <ele>484.1099853515625</ele>
+            </trkpt>
+            <trkpt lat="46.83833410893567" lon="8.1874900883995">
+                <ele>484.21998596191406</ele>
+            </trkpt>
+            <trkpt lat="46.83978811069392" lon="8.192561089992523">
+                <ele>492.3199920654297</ele>
+            </trkpt>
+            <trkpt lat="46.840864109573886" lon="8.194474088959396">
+                <ele>486.5</ele>
+            </trkpt>
+            <trkpt lat="46.84183610929176" lon="8.197371088899672">
+                <ele>485.4599914550781</ele>
+            </trkpt>
+        </trkseg>
+    </trk>
+</gpx>                
+```
 
 
 
