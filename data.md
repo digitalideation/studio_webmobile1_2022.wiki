@@ -1,4 +1,21 @@
-# Data sources and formats
+# Data sources and formats <!-- omit in toc -->
+
+- [Types of data](#types-of-data)
+  - [Unstructured data](#unstructured-data)
+  - [Structured data](#structured-data)
+  - [Semi-structured data](#semi-structured-data)
+- [Meta-data](#meta-data)
+- [Sources](#sources)
+  - [Use open data](#use-open-data)
+  - [Record or collect](#record-or-collect)
+  - [Extract](#extract)
+- [Formats](#formats)
+  - [JSON](#json)
+  - [XML](#xml)
+  - [CSV](#csv)
+  - [GeoJSON](#geojson)
+  - [GPX](#gpx)
+- [Tools](#tools)
 
 ## Types of data
 ### Unstructured data
@@ -77,7 +94,8 @@ Read more on [Wikipedia](https://en.wikipedia.org/wiki/Semi-structured_data)
 Meta-data provides information about data. It can include the author of the data, the creation or update date, the version, size, or quality.
 
 ## Sources
-**Use open data**. *"Open data is data that is openly accessible, exploitable, editable and shared by anyone for any purpose, even commercially. Open data is licensed under an open license."* (Source: [Wikipedia](https://en.wikipedia.org/wiki/Open_data)). Some data is published on [https://opendata.swiss/de](https://opendata.swiss/de) by the fedederal, cantonal or municipal governments in Switzerland.
+### Use open data
+*"Open data is data that is openly accessible, exploitable, editable and shared by anyone for any purpose, even commercially. Open data is licensed under an open license."* (Source: [Wikipedia](https://en.wikipedia.org/wiki/Open_data)). Some data is published on [https://opendata.swiss/de](https://opendata.swiss/de) by the fedederal, cantonal or municipal governments in Switzerland.
 
 Open data comes in many forms and formats. Typically it is structured or semi-structured.
 - *Files*: data can be downloaded in bulk as a file, for example a zip, csv, json. This is fine for data that changes rarely.
@@ -85,16 +103,19 @@ Open data comes in many forms and formats. Typically it is structured or semi-st
 
 Let us start a **collection of data sources** in this [document](https://docs.google.com/document/d/1ijMmVlom_C062FBuoj5Fs5td0DkQqzLaz7gp4SMY-ww/edit?usp=sharing). Please add yours to share them  with the class.
     
-**Record or collect** your own data (e.g. with a smartwatch, a GPS tracking device or an app on your phone)
+### Record or collect
+Record or collect your own data (e.g. with a smartwatch, a GPS tracking device or an app on your phone)
 
-**Extract** data from unstructured or semi-structured data.
+### Extract
+Extract data from unstructured or semi-structured data.
 - Automatically from unstructured or semi-structureed data, for example the location from photos or scraping a website.
 - Manually, turning unstructured data into structured or semi-structured data. For example by reading a myth and creating location entities in a database.
 
 ## Formats
 Below are some data formats that are commonly used for open data, with a special focus on formats for storing geopgraphical data. Other formats are possible. Most of these formats can be easily parsed by the common programming languages or there exist libraries that do so.
 
-- **JSON** (JavaScript Object Notation): open standard data exchange and file format. It was derived from JavaScript, but many other programming languages can handle it. JSON is often used in REST APIs. As a JavaScript user, be aware that in JSON notation, all object keys must use double quotes, while JavaScript also allows single or no quotes for keys. Also for strings, only double quotes are allowed.
+### JSON
+JavaScript Object Notation (JSON) is an open standard data exchange and file format. It was derived from JavaScript, but many other programming languages can handle it. JSON is often used in REST APIs. As a JavaScript user, be aware that in JSON notation, all object keys must use double quotes, while JavaScript also allows single or no quotes for keys. Also for strings, only double quotes are allowed.
    
 
     Bathing water quality in Thurgau. Source: [opedata.swiss](https://opendata.swiss/de/dataset/gewasserqualitat-an-offentlichen-badeplatzen-im-kanton-thurgau)
@@ -123,7 +144,8 @@ Below are some data formats that are commonly used for open data, with a special
     ```
 
 
-- **XML** (Extensible Markup Language)  is a markup language and file format for storing, transmitting, and reconstructing arbitrary data. XML can be used with a schema system. It is a commonly used format for transmitting data through web services. It is also used to store documents, for example for the open document format (ODF) or vector graphics (SVG).
+### XML
+Extensible Markup Language (XML) is a markup language and file format for storing, transmitting, and reconstructing arbitrary data. XML can be used with a schema system. It is a commonly used format for transmitting data through web services. It is also used to store documents, for example for the open document format (ODF) or vector graphics (SVG).
 
    Water temperatures. Source: [opendata.swiss](https://opendata.swiss/de/dataset/wassertemperaturen-freibader)
 
@@ -156,7 +178,8 @@ Below are some data formats that are commonly used for open data, with a special
     </bathinfos>   
     ```
 
-- **CSV** (comma-separated values): is text-based file format that is not fully standardized. CSV can used to store tabular data. Each line in the CSV files corresponds to one row in the table. Columns are often separated with comma, but sometimes other delimiters, such as semi-colons, are used. Each row needs to have the same number of columns Sometimes, the first row in a CSV files represents the table header. CSVs can be easily loaded into Excel.
+### CSV
+Comma-separated values (CSV) is text-based file format that is not fully standardized. CSV can used to store tabular data. Each line in the CSV files corresponds to one row in the table. Columns are often separated with comma, but sometimes other delimiters, such as semi-colons, are used. Each row needs to have the same number of columns Sometimes, the first row in a CSV files represents the table header. CSVs can be easily loaded into Excel.
 
     Bathing water quality in Thurgau (same as the json example, this time in csv). Source: [opedata.swiss](https://opendata.swiss/de/dataset/gewasserqualitat-an-offentlichen-badeplatzen-im-kanton-thurgau)
     ``` cs
@@ -173,7 +196,8 @@ Below are some data formats that are commonly used for open data, with a special
     | 14.05.2019     | 4        | 6446 | "Wiedehorn Badeplatz" | "Bodensee" | 286519   | B                |
  
 
-- **GeoJSON** is an open [standard](https://geojson.org/) file format for representing map data based on JSON. *"GeoJSON supports the following geometry types: Point, LineString, Polygon, MultiPoint, MultiLineString, and MultiPolygon. Geometric objects with additional properties are Feature objects. Sets of features are contained by FeatureCollection objects."*
+### GeoJSON
+GeoJSON is an open [standard](https://geojson.org/) file format for representing map data based on JSON. *"GeoJSON supports the following geometry types: Point, LineString, Polygon, MultiPoint, MultiLineString, and MultiPolygon. Geometric objects with additional properties are Feature objects. Sets of features are contained by FeatureCollection objects."*
 
     ``` json
     {
@@ -187,9 +211,10 @@ Below are some data formats that are commonly used for open data, with a special
         }
     }
     ```
-- **GPX** (GPS Exchange Format) an XML-based file format for GPS data. It can be used to describe waypoints, tracks, and routes. GPX tracks are often produced in route-planning applications and can be loaded onto GPS devices or smartwatches.
+### GPX
+GPS Exchange Format (GPX) is an XML-based file format for GPS data. It can be used to describe waypoints, tracks, and routes. GPX tracks are often produced in route-planning applications and can be loaded onto GPS devices or smartwatches.
 
-    Source: Example track exported from [Switzerland Mobility](https://map.mountainbikeland.ch).
+Source: Example track exported from [Switzerland Mobility](https://map.mountainbikeland.ch).
 
     ``` xml
     <?xml version="1.0" encoding="utf-8"?>
