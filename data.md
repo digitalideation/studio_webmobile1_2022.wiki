@@ -10,14 +10,14 @@
 
 Text documents, photos, videos.
 
-```
-
+<code>
 History of the Lucerne University of Applied Sciences and Arts  History in brief
 
 Established in 1997, the Lucerne University of Applied Sciences and Arts is the applied university of the six Central Swiss cantons Lucerne, Uri, Schwyz, Obwalden, Nidwalden and Zug. It is by a clear margin the largest educational institution in the region.
 
 1996: the Federal University of Applied Sciences Act, the legal framework underpinning Switzerland’s applied universities, comes into force. Its objective is to implement a dual education system in Switzerland at tertiary level and boost the country’s economic performance and innovation. The applied universities will be created by converting and merging existing professional colleges in the various Swiss regions. Central Switzerland files a formal request with the Federal Department of Economic Affairs for the establishment and running of the Fachhochschule Zentralschweiz (FHZ – University of Applied Sciences of Central Switzerland), beginning in the 1997/1998 academic year.  
-```
+</code>
+
 Source [HSLU website](https://www.hslu.ch/en/lucerne-university-of-applied-sciences-and-arts/about-us/portrait/history/)
 
 
