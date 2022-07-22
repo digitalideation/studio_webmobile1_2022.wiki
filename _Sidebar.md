@@ -6,5 +6,5 @@ Design Inhalte
 </ul>   
 Informatik Inahlte
  <ul>
- <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/data">Datenquellen und -formate</a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Data">Datenquellen und -formate</a></li>
 </ul>
