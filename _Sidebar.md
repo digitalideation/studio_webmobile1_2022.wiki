@@ -4,7 +4,8 @@ Design Inhalte
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Web-Maps">Mini Intro Web Maps</a></li> 
 
 </ul>   
-Informatik Inahlte
+Informatik Inhalte
  <ul>
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Data">Datenquellen und -formate</a></li>
+ <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/JavaScript_Frameworks">Single Page Applications und JavaScript Frameworks</a></li>
 </ul>
