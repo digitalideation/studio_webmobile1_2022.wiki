@@ -11,6 +11,7 @@
   - [Performance implications](#performance-implications)
 - [Web Components](#web-components)
 - [You may not need a framework](#you-may-not-need-a-framework)
+- [Your task](#your-task)
 - [Sources / reading material](#sources--reading-material)
 # Single-Page Applications (SPAs)
 Single-page applications (SPAs) load a single HTML file and dynamically load new content from the server. They avoid complete page loads after the initial load and can offer a smoother user experience (at the cost of a longer initial load). Typically they include some client-side logic to manage multiple views instead of loading new HTML pages. They also make it easier (compared to multi-page applications) to preserve state across multiple views.
@@ -152,6 +153,14 @@ There also exist framework for web components that provide syntactic sugar and a
 # You may not need a framework
 Remember that you can write websites without a JavaScript framework and not every websites needs to be a Single Page Application. If your content is relatively static and simple, you may have better performance with an old-school website consisting of one or more linked HTML files.
 
+# Your task
+- Work through the Vue tutorial (or the framework of your choice). You can choose from:
+  - [Vue Master Video](https://www.vuemastery.com/courses/intro-to-vue-3/intro-to-vue3)
+  - [Text based, offical](https://vuejs.org/tutorial/#step-1)
+  - [Text based, MDN](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Client-side_JavaScript_frameworks#vue_tutorials)
+
+- Create a simple application that displays the commutes of your team
+
 # Sources / reading material
 1. [Single-Page Applications vs. Multi-Page Applications](https://web.dev/learn/pwa/architecture/)
 2. [App shell model](https://developer.chrome.com/blog/app-shell/)
@@ -172,4 +181,3 @@ Remember that you can write websites without a JavaScript framework and not ever
 17. [Client-side routing in Vanilla JS](https://www.willtaylor.blog/client-side-routing-in-vanilla-js/)
 18. [Martin Splitt on Search Engine Optimization](https://www.youtube.com/watch?v=QrSxInZzEmI)
 19. [JavaScript SEO bascis](https://developers.google.com/search/docs/advanced/javascript/javascript-seo-basics?hl=en)
-20. 
