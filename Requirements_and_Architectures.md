@@ -7,16 +7,16 @@ Requirements engineering for a software project *"involves finding out what peop
 
 User stories can be epxressed in the following form:
 
-*"As a [persona], I [want to], [so that]."*
+*"As a [persona], I want to [functionality], so that [benefit]."*
 
 Here are some example user stories for Ilias:
-- As a lecturer, I want to create a project submission for my class.
+- As a lecturer, I want to create a project submission for my class, so that my students are informed.
 - As a student, I want to see when the deadline is for my project delivery, so that I can plan my work.
 - As a student, I want to receive an email 1 day before the deadline, so I don't miss any submissions.
 - As a lecturer, I want to download all handed-in projects in one go, so that I can review them efficiently.
 
 ## Functional requirements
-While the user story is written from the perspective of user, functional requirements are formulated from the perspective of a developer. A user story is typically broken down into multiple functional requirements. A functional requirement describes what a system must do.
+While the user story is written from the perspective of user, functional requirements are formulated from the perspective of a developer. A user story is typically broken down into multiple functional requirements. A functional requirement describes what a system must do. In a larger team, it is possible that you, as a developer, receive user stories from the UX team or product manager and it is your role to break them into functional requirements.
 
 From the above user stories we can derive the following functional requirements for Ilias (and more)
 - Users can log in to the systems.
