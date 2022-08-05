@@ -93,7 +93,7 @@ You can get free credit for some services (Heroku, MongoDB Atlas) through the [G
 2. [Requirement engineering](https://www.interaction-design.org/literature/book/the-encyclopedia-of-human-computer-interaction-2nd-ed/requirements-engineering)
 3. [Non-functional requirements overview](https://www.linkedin.com/pulse/non-functional-requirements-overview-bill-phillips)
 4. [Writing non-functional requirements](https://www.linkedin.com/pulse/writing-non-functional-requirements-bill-phillips)
-5. [Non-functional requirements])(https://en.wikipedia.org/wiki/Non-functional_requirement)
+5. [Non-functional requirements](https://en.wikipedia.org/wiki/Non-functional_requirement)
 6. [Contentful CMS](https://www.contentful.com/)
 7. [Github student developer pack](https://education.github.com/pack)
 8. [Requirements analysis](https://en.wikipedia.org/wiki/Requirements_analysis)
