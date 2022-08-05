@@ -148,7 +148,10 @@ JavaScript framework bring an overhead compared to plain HTML & JavaScript websi
 
 # Web Components
 The JavaScript frameworks mentioned above solve address some of the challenges that arose when developers started to build more complex applications with JavaScript. A major feature of these frameworks is support for re-usable components. For example, a special card element can be written once and re-used in multiple places. However, re-use is only supported well within the same framewok and it is not advisable to mix and match components from React, Vue, and Angular in single website. 
-There also exist framework for web components that provide syntactic sugar and additional features on top of the web standards, for example [Stencil](https://stenciljs.com/) or [lit](https://lit.dev/).
+
+To bring a component model natively to the web platform, a set of new standards has been created. The standards support encapsulation, templating and the custom elements natively in the web platfrom through [shadow DOM, HTML templates and custom elements](https://developer.mozilla.org/en-US/docs/Web/Web_Components).
+
+Frameworks exist for web components that provide syntactic sugar and additional features on top of the web standards, for example [Stencil](https://stenciljs.com/) or [lit](https://lit.dev/). Vue also integrates the web component standards and can integrate native web components as well as export Vue components as web components ([see docs](https://vuejs.org/guide/extras/web-components.html#web-components-vs-vue-components)).
 
 # You may not need a framework
 Remember that you can write websites without a JavaScript framework and not every websites needs to be a Single Page Application. If your content is relatively static and simple, you may have better performance with an old-school website consisting of one or more linked HTML files.
@@ -178,6 +181,7 @@ Remember that you can write websites without a JavaScript framework and not ever
 14. [CSS tricks: an introduction to Web Components](https://css-tricks.com/an-introduction-to-web-components/)
 15. [Lit web component framework](https://lit.dev/)
 16. [Stencil web component framework](https://lit.dev/)
-17. [Client-side routing in Vanilla JS](https://www.willtaylor.blog/client-side-routing-in-vanilla-js/)
-18. [Martin Splitt on Search Engine Optimization](https://www.youtube.com/watch?v=QrSxInZzEmI)
-19. [JavaScript SEO bascis](https://developers.google.com/search/docs/advanced/javascript/javascript-seo-basics?hl=en)
+17. [Vue and web components](https://vuejs.org/guide/extras/web-components.html#web-components-vs-vue-components)
+18. [Client-side routing in Vanilla JS](https://www.willtaylor.blog/client-side-routing-in-vanilla-js/)
+19. [Martin Splitt on Search Engine Optimization](https://www.youtube.com/watch?v=QrSxInZzEmI)
+20. [JavaScript SEO bascis](https://developers.google.com/search/docs/advanced/javascript/javascript-seo-basics?hl=en)
