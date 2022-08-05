@@ -16,7 +16,7 @@ Here are some example user stories for Ilias:
 - As a lecturer, I want to download all handed-in projects in one go, so that I can review them efficiently.
 
 ## Functional requirements
-While the user story is written from the perspective of user, functional requirements are formulated from the perspective of a developer. A user story is typically broken down into multiple functional requirements. A functional requirement describes what a system must do. In a larger team, it is possible that you, as a developer, receive user stories from the UX team or product manager and it is your role to break them into functional requirements.
+While the user story is written from the perspective of user, functional requirements are formulated from the perspective of what a system must be able to do. A user story is typically broken down into multiple functional requirements. A functional requirement describes what a system must do. In a larger team, it is possible that you, as a developer, receive user stories from the UX team or product manager and it is your role to break them into functional requirements.
 
 From the above user stories we can derive the following functional requirements for Ilias (and more)
 - Users can log in to the systems.
