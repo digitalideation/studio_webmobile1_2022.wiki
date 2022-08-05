@@ -10,23 +10,23 @@ User stories can be epxressed in the following form:
 *"As a [persona], I want to [functionality], so that [benefit]."*
 
 Here are some example user stories for Ilias:
-- As a lecturer, I want to create a project submission for my class, so that my students are informed.
+- As a lecturer, I want to create a project assignment for my class, so that my students are informed.
 - As a student, I want to see when the deadline is for my project delivery, so that I can plan my work.
-- As a student, I want to receive an email 1 day before the deadline, so I don't miss any submissions.
+- As a student, I want to receive an email 1 day before the deadline, so I don't miss any assignments.
 - As a lecturer, I want to download all handed-in projects in one go, so that I can review them efficiently.
 
 ## Functional requirements
-While the user story is written from the perspective of user, functional requirements are formulated from the perspective of what a system must be able to do. A user story is typically broken down into multiple functional requirements. A functional requirement describes what a system must do. In a larger team, it is possible that you, as a developer, receive user stories from the UX team or product manager and it is your role to break them into functional requirements.
+While the user story is written from the perspective of user, functional requirements are formulated from the perspective of what a system must be able to do. A user story is typically broken down into multiple functional requirements. The functional requirements should be very granular and as detailed as possible. In a larger team, it is possible that you, as a developer, receive user stories from the UX team or product manager and it is your role to break them into functional requirements.
 
 From the above user stories we can derive the following functional requirements for Ilias (and more)
 - Users can log in to the systems.
 - Users can have a lecturer or a student role for each class.
 - Students and lecturer are assigned to classes based on MyCampus
-- Lecturer can create submissions for their classes and set a deadline
-- Students can access information about submissions
+- Lecturer can create assignments for their classes and set a deadline
+- Students can access information about assignments of the classes they are enrolled in
 - The system sends a reminder email 24 hours before a deadline to all students enrolled in the class
-- Students can upload files to hand in their work
-- Multiple submissions can be downloaded in bulk (zip file)
+- Students can upload files to assignments to hand in their work
+- Multiple submissions can be downloaded in bulk (zip file) by a lecturer
 - ...
 
 
