@@ -9,4 +9,5 @@ Informatik Inhalte
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Data">Datenquellen und -formate</a></li>
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/JavaScript_Frameworks">Single Page Applications und JavaScript Frameworks</a></li>
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Requirements_and_Architectures">Requirements und Architektur</a></li>
+  <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Agile">Agile Prozesse</a></li>
 </ul>
