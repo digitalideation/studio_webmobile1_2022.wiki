@@ -11,4 +11,5 @@ Informatik Inhalte
  <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Requirements_and_Architectures">Requirements und Architektur</a></li>
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Agile">Agile Prozesse</a></li>
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Clean_Code_and_Code_Reviews">Clean Code und Code Reviews</a></li>
+    <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Debugging">Debugging</a></li>
 </ul>
