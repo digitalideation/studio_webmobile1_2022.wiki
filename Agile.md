@@ -20,8 +20,9 @@ Here are some ideas to get you started:
 - [Trello](https://trello.com/)
 
 ## Resources
-- [Scrum vs. Kanban](https://www.atlassian.com/agile/kanban/kanban-vs-scrum)
-- [Scrum](https://www.atlassian.com/agile/scrum)
-- [Kanban](https://www.atlassian.com/agile/kanban)
-- [Agile user stories](https://www.atlassian.com/agile/project-management/user-stories)
-- [Definition of done](https://www.agilealliance.org/glossary/definition-of-done)
+1. [Scrum vs. Kanban](https://www.atlassian.com/agile/kanban/kanban-vs-scrum)
+2. [Scrum](https://www.atlassian.com/agile/scrum)
+3. [Kanban](https://www.atlassian.com/agile/kanban)
+4. [Agile user stories](https://www.atlassian.com/agile/project-management/user-stories)
+5. [Definition of done](https://www.agilealliance.org/glossary/definition-of-done)
+   

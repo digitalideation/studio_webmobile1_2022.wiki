@@ -185,3 +185,5 @@ Remember that you can write websites without a JavaScript framework and not ever
 18. [Client-side routing in Vanilla JS](https://www.willtaylor.blog/client-side-routing-in-vanilla-js/)
 19. [Martin Splitt on Search Engine Optimization](https://www.youtube.com/watch?v=QrSxInZzEmI)
 20. [JavaScript SEO bascis](https://developers.google.com/search/docs/advanced/javascript/javascript-seo-basics?hl=en)
+21. [Advanced Vue: State management with reactivity](https://vuejs.org/guide/scaling-up/state-management.html#simple-state-management-with-reactivity-api)
+22. [Advanced Vue: Pinia store](https://pinia.vuejs.org/)
