@@ -1,8 +1,12 @@
 <a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki">Projektbriefing</a><br/><br/>
+Workshop Konzept
 Design Inhalte
 <ul>
-  <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Web-Maps">Mini Intro Web Maps</a></li> 
-
+  <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Web-Maps">Intro Web Maps und Mapbox</a></li> 
+    <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/praxis-mapbox">Praxis Mapbox</a></li> 
+<li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Projektarchitektur">SPA für Designer</a></li> 
+<li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Scrollytelling">Scrollytelling</a></li> 
+<li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Accessibility">Accessibiliy</a></li> 
 </ul>   
 Informatik Inhalte
  <ul>
