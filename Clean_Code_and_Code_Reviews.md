@@ -63,3 +63,4 @@ From now on, follow the feature branch workflow and have all merges into master 
 5. [Code reviews exaplained by Athenian](https://athenian.com/blog/how-code-reviews-should-be-conducted)
 6. [Conventional commits](https://www.conventionalcommits.org/en/v1.0.0/#summary)
 7. [Semantic versioning](https://semver.org/)
+8. [Behaviour driven development](https://en.wikipedia.org/wiki/Behavior-driven_development)
