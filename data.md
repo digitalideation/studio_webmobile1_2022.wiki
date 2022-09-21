@@ -19,7 +19,7 @@
 
 ## Types of data
 ### Unstructured data
-  - Does not have a predefined data model or schmema. Instead, it is often text-heavy. 
+  - Does not have a predefined data model or schema. Instead, it is often text-heavy. 
   - Is harder to process by an algorithm.
   - Is very common
 
@@ -112,7 +112,7 @@ Extract data from unstructured or semi-structured data.
 - Manually, turning unstructured data into structured or semi-structured data. For example by reading a myth and creating location entities in a database.
 
 ## Formats
-Below are some data formats that are commonly used for open data, with a special focus on formats for storing geopgraphical data. Other formats are possible. Most of these formats can be easily parsed by the common programming languages or there exist libraries that do so.
+Below are some data formats that are commonly used for open data, with a special focus on formats for storing geographical data. Other formats are possible. Most of these formats can be easily parsed by the common programming languages or there exist libraries that do so.
 
 ### JSON
 JavaScript Object Notation (JSON) is an open standard data exchange and file format. It was derived from JavaScript, but many other programming languages can handle it. JSON is often used in REST APIs. As a JavaScript user, be aware that in JSON notation, all object keys must use double quotes, while JavaScript also allows single or no quotes for keys. Also for strings, only double quotes are allowed.
@@ -253,6 +253,7 @@ Source: Example track exported from [Switzerland Mobility](https://map.mountainb
 
 ## Tools
 - [Mapbox](https://www.mapbox.com/) to display geo data in GeoJSON, GPX, or KML format.
-- Micorsoft Excel to display and analyse CSV data
+- Microsoft Excel to display and analyse CSV data
 - [Postman](https://www.postman.com/) to access webservices
+- [Hoppscotch](https://hoppscotch.io/) alternative to Postmain, open-source and web-based.
 - [Visual studio code](https://code.visualstudio.com/) to pretty print JSON or XML documents.
