@@ -13,7 +13,7 @@ Wir bieten euch eine Systematisierung an, anhand der ihr euer eigenes Konzept po
 
 Diese Positionierung (allenfalls ergänzt mit weiteren Kategorien) gibt euch die inhaltliche und visuelle Richtung vor. 
 
-Die zwei Inputs von <a href="https://christianschneider.ch/">Christian Schneider</a> (21.9.) und <a href="https://raluca-nicola.net/">Raluca Nicloai </a> (29.9.) werden euch Einblick in weitere Arbeitsmethoden und Themen geben. 
+Die zwei Inputs von <a href="https://christianschneider.ch/">Christian Schneider</a> (21.9.) und <a href="https://raluca-nicola.net/">Raluca Nicloa </a> (29.9.) werden euch Einblick in weitere Arbeitsmethoden und Themen geben. 
 Ziel der Konzeptphase wird sein, dass ihr euer eigenes Briefing entwickelt, das 
 * eine leitende Frage zu sozialem Verhalten / Ressourcen / Umwelt / Kunst und Design beinhaltet:
 * Beispiel Ausgangspunkt persönliche Neugier: Wieviele Bäume/Füchse gibt auf Luzerner Stadtgebiet? Woher kommen die Bestandteile meines iPhones? 
