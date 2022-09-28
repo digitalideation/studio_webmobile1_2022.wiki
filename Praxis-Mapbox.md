@@ -15,19 +15,13 @@ Tilesets könnt ihr aus folgenden Dateiformaten erstellen: MBTiles-, KML-, GPX-,
 * Quelle auswählen, Spur auswählen
 * Linie als Typ wählen (der Standard ist Füllung)
 * Zu Stil wechseln und Stil bearbeiten (Farbe, Blur, Strichdicke etc.)
-<br/>
-Code Beispiele zu GPX
-* [Track über Stil einbinden](https://github.com/digitalideation/studio_webmobile1_2021/blob//master/
-mapbox-standalone-examples/exp-5.html)
-* [Track als Daten aus File einlesen und einbinden](https://github.com/digitalideation/studio_webmobile1_2021/blob/master/mapbox-standalone-examples/exp-6.html)
-
 Videotutorial: https://www.loom.com/share/09b000d7e6d34563ab3b72417c009213
 
 # Dataset
 Ein Dataset ist eine bearbeitbare Sammlung von GeoJSON-Features. Ihr könnt den Dataset-Editor von Mapbox Studio oder die Datasets-API, um Datasets zu erstellen und zu bearbeiten. Dabei könnt ihr selber zeichnen oder bestehende Sets importieren -> Datasets müssen in Tilesets exportiert werden, um im Stileditor gestaltet werden zu können.
 
 ## Übung Dataset erstellen
-* Importiere einen Auszug aus dem Baumkataster der Stadt Zürich als GeoJSON (*). File: https://github.com/digitalideation/studio_webmobile1_2021/blob/main/mapbox-standalone-examples/assets/gsz.baumkataster_baumstandorte.json <br/>
+* Importiere einen Auszug aus dem Baumkataster der Stadt Zürich als GeoJSON (*). File: https://raw.githubusercontent.com/digitalideation/studio_webmobile1_2021/main/mapbox-standalone-examples/assets/gsz.baumkataster_baumstandorte.json <br/>
 Nach dem Import kannst du jeden Punkt untersuchen und sehen, was dazu erfasst ist, z.Bsp. Pflanzjahr und Kronendurchmesser. 
 * Aus dem Dataset machst du ein Tileset, Neues Tileset erstellen -> Create from Dataset
 * Erstelle einen neuen Blank Stil und eine neue Ebene, wähle die Bäume als Source
@@ -47,6 +41,9 @@ Mehr GeoJSON findest du hier:
 
 Videotutorial: https://www.loom.com/share/4566e85d5a0b4834afb8371976f78a4c
 ***
+## Heatmap Baumdichte 
+Ein Tutorial zur Einbindung von geojson über die SDK. Erstellung einer Heatmap basierend auf Baumdichte und Alter.
+https://docs.mapbox.com/help/tutorials/make-a-heatmap-with-mapbox-gl-js/
 
 ## Custom Markers
 [https://docs.mapbox.com/help/tutorials/custom-markers-gl-js/](https://docs.mapbox.com/help/tutorials/custom-markers-gl-js/)
