@@ -82,7 +82,7 @@ Below you can find some reference architectures for your project. Depending on y
 
 
 
-You can get free credit for some services (Heroku, MongoDB Atlas) through the [Github student developer pack](https://education.github.com/pack).
+You can get free credit for some services (Heroku, MongoDB Atlas) through the [Github student developer pack](https://education.github.com/pack). Or you can use the HSLU cloud managed by [Enterprise Lab](https://resource-form.enterpriselab.ch/).
 
 # Your tasks
 - Create a requirement analysis for your project: Write a small set of user stories. Derive functional requirements from them and define non-functional requirements. Document your user stories, the functional and non-functional requirements.
@@ -97,3 +97,4 @@ You can get free credit for some services (Heroku, MongoDB Atlas) through the [G
 6. [Contentful CMS](https://www.contentful.com/)
 7. [Github student developer pack](https://education.github.com/pack)
 8. [Requirements analysis](https://en.wikipedia.org/wiki/Requirements_analysis)
+9. [HSLU Enterprise Lab resource Request form](https://resource-form.enterpriselab.ch/)
