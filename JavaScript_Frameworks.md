@@ -137,7 +137,8 @@ Things to consider include
 - Existing code, company guidelines
 - License model
 - Learning curve
-- Finanicing, organization
+- Financing, organization
+- Ecosystem, tooling
 - ...
 
 If you're interested in looking at a small demo project implemented with different frameworks, have a look at [TodoMVC](https://todomvc.com/). Note that the project is older and may not use the newest version of each framework. Or have a look at how Wikimedia debated the choice in this [RFC](https://phabricator.wikimedia.org/T241180).
