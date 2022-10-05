@@ -51,7 +51,7 @@ SPAs will often separate content and layout in the client. When content and layo
   ```html
     <div class="commute">
         <h2>
-        Maria Husmann's commute
+        <span class="person"></span>'s commute
         </h2>
         <p class="intro">
         This is <span class="person"></span>
@@ -61,7 +61,7 @@ SPAs will often separate content and layout in the client. When content and layo
         <p class="commute-start"></p>
 
         <img  class="start" />
-        <p class="commute-destination">to Emmenbrücke</p>
+        <p class="commute-destination"></p>
         <img  class="destination" />
     </div>
   ```
