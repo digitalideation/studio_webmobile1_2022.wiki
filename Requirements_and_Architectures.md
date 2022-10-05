@@ -5,7 +5,7 @@ Requirements engineering for a software project *"involves finding out what peop
 ## User stories
 *"A user story is an informal, general explanation of a software feature written from the perspective of the end user. Its purpose is to articulate how a software feature will provide value to the customer."* (source: [Atlassian](https://www.atlassian.com/agile/project-management/user-stories)).
 
-User stories can be epxressed in the following form:
+User stories can be expressed in the following form:
 
 *"As a [persona], I want to [functionality], so that [benefit]."*
 
@@ -31,7 +31,7 @@ From the above user stories we can derive the following functional requirements 
 
 
 ## Non-functional requirements
-A non-functional requirement specifices how a system should do something.
+A non-functional requirement specifies how a system should do something.
 
 Some examples 
 - Multi-language support (German, English)
@@ -49,7 +49,7 @@ Some examples
 In this project, you can choose to work with a content management system (CMS) or a database. 
 Compared to a database (relational or NoSQL), a CMS already does a lot of work for us. It makes it easier to define our content (by providing a UI) and to add content without needing a lot of technical skills. It also provides help to manage media content such as images, which databases typically don't offer. CMS typically also offer functionality such as scheduling when content should be published, multi-language support or the option to save draft. A CMS helps us decouple content (texts, images, etc.) from code. Designers and developers can work independently and still work together. For more complex applications, it can make sense to use a database instead of or alongside a CMS. 
 
-We recommend the [Contentful CMS](https://www.contentful.com/) in this class. Contentful is a headless CMS, which means that it only stores the content, but not the presentation. In a traditional CMSs like Wordpress we would also store presentation (templates) in the CMS. We don't do that in a headless CMS. Instead, the content is accessed over an API and we can choose our own technologie to display it. In our case, we will use Vue.js for that.
+We recommend the [Contentful CMS](https://www.contentful.com/) in this class. Contentful is a headless CMS, which means that it only stores the content, but not the presentation. In a traditional CMSs like Wordpress we would also store presentation (templates) in the CMS. We don't do that in a headless CMS. Instead, the content is accessed over an API and we can choose our own technology to display it. In our case, we will use Vue.js for that.
 
 
 Choose a CMS if
@@ -97,4 +97,4 @@ You can get free credit for some services (Heroku, MongoDB Atlas) through the [G
 6. [Contentful CMS](https://www.contentful.com/)
 7. [Github student developer pack](https://education.github.com/pack)
 8. [Requirements analysis](https://en.wikipedia.org/wiki/Requirements_analysis)
-9. [HSLU Enterprise Lab resource Request form](https://resource-form.enterpriselab.ch/)
+9. [HSLU Enterprise Lab resource request form](https://resource-form.enterpriselab.ch/)
