@@ -18,11 +18,13 @@ Here are some ideas to get you started:
 - [Gitlab as a service](https://gitlab.com)
 - [Github](https://gitlab.com)
 - [Trello](https://trello.com/)
+- [Roadmap Template for Notion](https://www.notion.so/templates/roadmap)
 
 ## Resources
-1. [Scrum vs. Kanban](https://www.atlassian.com/agile/kanban/kanban-vs-scrum)
-2. [Scrum](https://www.atlassian.com/agile/scrum)
-3. [Kanban](https://www.atlassian.com/agile/kanban)
-4. [Agile user stories](https://www.atlassian.com/agile/project-management/user-stories)
-5. [Definition of done](https://www.agilealliance.org/glossary/definition-of-done)
+1. [Atlassian: Scrum vs. Kanban](https://www.atlassian.com/agile/kanban/kanban-vs-scrum)
+2. [Notion: Scrum vs. Kanban](https://www.notion.so/blog/kanban-vs-scrum)
+3. [Scrum](https://www.atlassian.com/agile/scrum)
+4. [Kanban](https://www.atlassian.com/agile/kanban)
+5. [Agile user stories](https://www.atlassian.com/agile/project-management/user-stories)
+6. [Definition of done](https://www.agilealliance.org/glossary/definition-of-done)
    
