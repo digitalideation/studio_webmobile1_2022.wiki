@@ -1,11 +1,15 @@
-# Simple Vue Project without cli (Intro Basic)
+## Simple Vue Project without cli (Intro Basic)
+Eine Demo, wie die Vue Library über CDN eingebunden werden kann.
+Gut zum Einstieg, erklärt, wie Vue auf DOM zugreift und Templates rendert.<br/>
 https://www.youtube.com/watch?v=YrxBCBibVo0 <br/>
 https://github.com/iamshaunjp/Vue-3-Firebase
 
-# Create Vue Project with cli
-(Die Vue CLI ist ein Toolkit für die Arbeit mit Vue im Terminal. `vue create` z.Bsp. kreiert ein neues Projekt)
+## Create Vue Project with CLI
+(Die Vue CLI ist ein Toolkit für die Arbeit mit Vue im Terminal. `vue create` z.Bsp. kreiert ein neues Projekt)<br/>
+NetNinja Tutorial 3 bis 5 gibt einen guten Einblick: <br/>
 https://www.youtube.com/watch?v=GWRvrSqnFbM
 
+# Walk Through Create Project 
 ## Node.js installieren
 (falls noch nicht installiert)
 https://nodejs.org/en/download/
@@ -18,6 +22,7 @@ https://nodejs.org/en/download/
 ## VSCode
 Projekt in VSCode öffnen<br/>
 `npm run serve` um den Entwicklungsserver zu starten
+`npm run build` um einen build Prozess auszulösen
 
 ***
 # Include Tailwind 
@@ -74,8 +79,7 @@ npm install json-server -s
 ## GSAP (Greensock) installieren falls benoetigt
 `npm install gsap -s`
 
-## Projekt starten
-`npm run serve` 
+
 
 ## Live Server starten
 `npx json-server --watch data/db.json` <br/>(allenfalls Pfad zum File anpassen)
