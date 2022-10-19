@@ -5,7 +5,9 @@ Design Inhalte
 <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Web-Maps">Intro Web Maps und Mapbox</a></li> 
 <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/praxis-mapbox">Praxis Mapbox (GPX, GeoJSON)</a></li> 
 <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/qgis">Praxis Mapbox (QGIS)</a></li> 
+<li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Tailwind">Tailwind CSS</a></li> 
 <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Projektarchitektur">SPA für Designer</a></li> 
+<li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/CreateVue">Vue für Designer</a></li> 
 <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Scrollytelling">Scrollytelling</a></li> 
 <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Accessibility">Accessibiliy</a></li> 
 </ul>   
