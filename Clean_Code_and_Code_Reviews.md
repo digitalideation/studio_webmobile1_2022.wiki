@@ -32,7 +32,7 @@ What are good commit messages? [Conventional commits](https://www.conventionalco
 ![Code reviews](resources/wtfm.jpg)
 
 ## Feature branch git workflow
-The feature branch git workflow
+The [feature branch workflow](https://www.atlassian.com/git/tutorials/comparing-workflows/feature-branch-workflow) is a way for using git that aligns well with the practice of code reviews. Note that merge requests and pull requests are 
 
 
 ## How to perform code reviews in your project
