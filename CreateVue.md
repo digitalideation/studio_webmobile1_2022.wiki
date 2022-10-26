@@ -29,12 +29,11 @@ Projekt in VSCode öffnen<br/>
 `npm install -D tailwindcss@latest postcss@latest autoprefixer@latest`<br/>
 tailwind.config.js generieren:<br/>
 `npx tailwindcss init -p`<br/>
-im tailwind.config.js die Pfade angeben, die Tailwind einschliessen soll. Achtung, Fileendung .vue nicht .html
+im tailwind.config.js die Pfade angeben, die Tailwind einschliessen soll. Achtung, Fileendung .vue einschliessen
 ```js
+/** @type {import('tailwindcss').Config} */
 module.exports = {
-    content: ["./src/**/*.{js, vue, ts}",
-        "./public/**/*.{js, vue.ts}"
-    ],
+    purge: ['./index.html', './src/**/*.{vue,js,ts,jsx,tsx}'],
     theme: {
         extend: {},
     },
