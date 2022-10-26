@@ -41,11 +41,11 @@ Zwei Studien:
 
 > According to Hassenzahl and Tractinsky (2006) the phrase “user experience” has several different meanings, which include usability, aesthetics, and hedonic qualities. They also relate UX to emotions such as fun, happiness, beauty, pleasure, enjoyment, and pride that may emerge in a human-product relationship. <br/><br/>
 > Participants believed that the parallax scrolling website was more fun than the non-parallax scrolling website. The results of the study also showed parallax scrolling to be more effective when used in a hedonic and fun context. In spite of these benefits two of the participants suffered motion sickness and experienced significant usability issues while interacting with the parallax scrolling website. As a result, this potential risk to participants raises some ethical issues that UX practitioners and web designers should consider when planning to implement parallax scrolling.<br/>
-> -- <cite>[The Effects of Parallax Scrolling on User Experience in Web DesignJUX. (2015, Februar 1). https://uxpajournal.org/de/the-effects-of-parallax-scrolling-on-user-experience-in-web-design/</cite><br/><br/>
+> -- <cite>[The Effects of Parallax Scrolling on User Experience in Web DesignJUX. (2015, Februar 1). <a href="https://uxpajournal.org/de/the-effects-of-parallax-scrolling-on-user-experience-in-web-design/">URL</a></cite><br/><br/>
 > Our findings suggest that parallax scrolling improves user engagement in storytelling website. We also observed that the participants spent time almost two times faster to find an object of interest in an online shop with parallax scrolling compared with the similar task in an online shop without parallax scrolling. 
-<br/>
+
 > -- <cite> Mahardika, W., Wibirama, S., Ferdiana, R., & Kusumawardani, S. S. (2018). A Novel User Experience Study of Parallax Scrolling using Eye Tracking and User Experience Questionnaire. International Journal on Advanced Science, Engineering and Information Technology, 8(4), 1226–1233.
-http://ijaseit.insightsociety.org/index.php?option=com_content&view=article&id=9&Itemid=1&article_id=6500
+<a href="http://ijaseit.insightsociety.org/index.php?option=com_content&view=article&id=9&Itemid=1&article_id=6500">URL</a>
 </cite>
 <br/><br/>
 
