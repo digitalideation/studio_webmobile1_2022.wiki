@@ -33,6 +33,8 @@ If your code is not behaving as expected, your mental model and the actual state
 - **Higlighting an element with a border**: For some CSS problems, it can be helpful the add a border to an element that you want to track to highlight it in the UI.
 - **Back tracking**: Undo your latest changes until you get to a state that behaves as expected. From there, work in very small increments up to your desired state and note where it fails. 
 - **Stackoverflow**: If you can isolate the problem and still don't understand why it happens, try asking on Stackoverflow. 
+- **Explain the problem to someone else**: Explaining the problem to someone else can often be enough for you to understand it, if not possibly the other person can help you. The someone else doesn't have to be a person, but could also just be a  [rubber duck](https://en.wikipedia.org/wiki/Rubber_duck_debugging)
+- **Change of scenery**: Sometimes it helps to get away from the code and come back with fresh eyes. Go for a walk, have lunch ...
 
 # Debug tools (in the browser and the back end)
 - Debugger
@@ -53,3 +55,5 @@ If your code is not behaving as expected, your mental model and the actual state
 4. [Vue Chrome plugin](https://chrome.google.com/webstore/detail/vuejs-devtools/nhdogjmejiglipccpnnnanhbledajbpd?hl=en)
 5. [Raygun JavaScript debugging tips](https://raygun.com/learn/javascript-debugging-tips)
 6. [Flavio Copes on debugging JavaScript](https://flaviocopes.com/debugging/)
+7. [Julia Evan's debugging manifesto](https://twitter.com/b0rk/status/1570060516839641092?s=20&t=GScTOJWZu8LpKFvA8r1MFA)
+8. [Julia Evan's debugging strategies](https://twitter.com/b0rk/status/1582754465438138368?s=20&t=GScTOJWZu8LpKFvA8r1MFA)
