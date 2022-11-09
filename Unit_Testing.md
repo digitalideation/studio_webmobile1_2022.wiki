@@ -19,4 +19,4 @@ Analyse your application and figure out where it makes sense to tests. Write a s
 - [React Testing library](https://testing-library.com/docs/react-testing-library/intro/)
 - [Unit tests for PhP](https://phpunit.de/getting-started/phpunit-9.html)
 - [Front-end testing is for everyone - article on CSS tricks](https://css-tricks.com/front-end-testing-is-for-everyone)
-- [Front-end testing pitfall - Smashing Magazine](https://www.smashingmagazine.com/2021/07/frontend-testing-pitfalls/)
+- [Front-end testing pitfalls - Smashing Magazine](https://www.smashingmagazine.com/2021/07/frontend-testing-pitfalls/)
