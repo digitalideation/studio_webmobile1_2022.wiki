@@ -4,6 +4,8 @@
 - Install Vitest
 - Install Vue test-utils
 - Optionally install the Vitest VS Code plugin
+- Setup your tests to generate a report on demand by specifing a reporter and outputfile in the [CLI](https://vitest.dev/guide/cli.html)
+- Optionally set up CI in with Github actions
 
 ## Your task
 Analyse your application and figure out where it makes sense to tests. Write a set of unit and component tests on your application. It is a good idea to also make your test fail in the beginning to make sure your tests are testing what you think they are.
@@ -20,3 +22,4 @@ Analyse your application and figure out where it makes sense to tests. Write a s
 - [Unit tests for PhP](https://phpunit.de/getting-started/phpunit-9.html)
 - [Front-end testing is for everyone - article on CSS tricks](https://css-tricks.com/front-end-testing-is-for-everyone)
 - [Front-end testing pitfalls - Smashing Magazine](https://www.smashingmagazine.com/2021/07/frontend-testing-pitfalls/)
+- [Vitest with Github actions](https://www.the-koi.com/projects/setting-up-a-superfast-ci-with-vitest-and-github-actions/)
