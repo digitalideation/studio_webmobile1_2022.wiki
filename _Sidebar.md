@@ -20,4 +20,6 @@ Informatik Inhalte
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Clean_Code_and_Code_Reviews">Clean Code und Code Reviews</a></li>
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Debugging">Debugging</a></li>
   <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Unit_Testing">Unit and Component Testing</a></li>
+  <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/End_to_End_Testing">End-to-End Testing</a></li>
+  <li><a href="https://github.com/digitalideation/studio_webmobile1_2022/wiki/Performance_Testing">Performance Testing</a></li>
 </ul>
